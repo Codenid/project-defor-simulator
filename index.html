@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>What If Peru? – Deforestation Simulator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="app">
+  <header>
+    <h1>What If Peru?</h1>
+    <p>Policy Decision Simulator · UBIGEO 100403 · Año 2024</p>
+  </header>
+
+  <section class="result">
+    <div class="ha">
+      <span id="ha-value">69.99</span>
+      <small>hectáreas deforestadas</small>
+    </div>
+  </section>
+
+  <section class="controls">
+    <h2>Policy Levers</h2>
+
+    <div class="slider">
+      <label>⛏️ Minería</label>
+      <input type="range" min="-20" max="20" value="2" data-driver="Mining">
+      <span class="value">+2%</span>
+    </div>
+
+    <div class="slider">
+      <label>🚜 Agricultura</label>
+      <input type="range" min="-20" max="20" value="1" data-driver="Agriculture">
+      <span class="value">+1%</span>
+    </div>
+
+    <div class="slider">
+      <label>🛣️ Infraestructura</label>
+      <input type="range" min="-20" max="20" value="1" data-driver="Infrastructure">
+      <span class="value">+1%</span>
+    </div>
+
+    <div class="slider">
+      <label>🌡️ Clima</label>
+      <input type="range" min="-20" max="20" value="0" data-driver="Climate">
+      <span class="value">0%</span>
+    </div>
+
+    <div class="slider">
+      <label>👥 Población</label>
+      <input type="range" min="-20" max="20" value="5" data-driver="Socioeconomic">
+      <span class="value">+5%</span>
+    </div>
+  </section>
+
+  <footer>
+    <p>ML Engine: XGBoost + SHAP · Baseline 2020</p>
+  </footer>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
